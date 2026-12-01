@@ -303,15 +303,83 @@ body {
     line-height: 1.5
 }
 
-.hero-note {
-    position: absolute;
-    bottom: -43px;
-    left: 10%;
+/* Clean Tech Minimalist Avatar */
+.hero-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.clean-avatar-wrapper {
+    position: relative;
+    padding: 12px;
     display: flex;
     align-items: center;
+    justify-content: center;
+}
+
+/* Vòng tròn bên ngoài (Outer Halo Ring) với viền đôi tinh tế */
+.avatar-ring-outer {
+    position: relative;
+    padding: 9px;
+    border-radius: 50%;
+    background: transparent;
+    border: 1.5px solid rgba(113, 185, 155, 0.45);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Vòng tròn avatar chính */
+.avatar-circle {
+    width: 270px;
+    height: 270px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #ffffff;
+    border: 4px solid #ffffff;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.03);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+}
+
+/* Ảnh chân dung */
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 50%;
+    transition: transform 0.5s ease;
+}
+
+/* Hiệu ứng tương tác mượt mà khi hover */
+.clean-avatar-wrapper:hover .avatar-ring-outer {
+    border-color: #71b99b;
+    box-shadow: 0 0 24px rgba(113, 185, 155, 0.25);
+    transform: scale(1.02);
+}
+
+.clean-avatar-wrapper:hover .avatar-circle {
+    box-shadow: 0 25px 55px rgba(0, 0, 0, 0.12);
+}
+
+.clean-avatar-wrapper:hover .avatar-img {
+    transform: scale(1.04);
+}
+
+.hero-note {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     gap: 10px;
-    font-size: 10px;
-    color: #858b92
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    color: #858b92;
 }
 
 .note-line {
@@ -1171,9 +1239,9 @@ body {
     .hero {
         grid-template-columns: 1fr;
         min-height: auto;
-        padding-top: 75px;
+        padding-top: 50px;
         padding-bottom: 105px;
-        gap: 55px
+        gap: 35px
     }
 
     .hero h1 {
@@ -1190,7 +1258,11 @@ body {
     }
 
     .hero-visual {
-        padding: 0 25px 15px
+        order: -1;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center
     }
 
     .portrait-frame {
@@ -1204,9 +1276,22 @@ body {
         height: 75px
     }
 
+    .clean-avatar-wrapper {
+        padding: 6px;
+    }
+
+    .avatar-ring-outer {
+        padding: 7px;
+    }
+
+    .avatar-circle {
+        width: 205px;
+        height: 205px;
+    }
+
     .hero-note {
-        left: 5%;
-        bottom: -27px
+        margin-top: 14px;
+        justify-content: center;
     }
 
     .scroll-cue {
