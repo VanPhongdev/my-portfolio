@@ -24,6 +24,6 @@ Giao diện co giãn theo màn hình, có menu di động, đánh dấu mục đ
 
 ## Download CV
 
-Chia sẻ riêng tệp PDF trên Google Drive cho bất kỳ ai có đường liên kết với quyền xem và cho phép tải xuống. Trong `index.html`, thay `GOOGLE_DRIVE_URL` bằng liên kết chia sẻ, rồi bỏ hai dòng `<!--` và `-->` bao quanh thẻ `a` của CV. Nút sẽ mở Drive ở tab mới để người xem tải PDF.
+Nút Download CV mở bản xem trước trên Google Drive trong tab mới. Nếu đổi đường dẫn, cập nhật `href` của thẻ `a.cv-link` trong `index.html`. Kiểm tra bằng cửa sổ ẩn danh để đảm bảo người có liên kết có thể xem và tải PDF.
 
 Tệp `cv.pdf` ở thư mục gốc được Git bỏ qua. Khi triển khai thủ công, không tải tệp này lên máy chủ.
