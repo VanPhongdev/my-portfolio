@@ -14,7 +14,8 @@ Giao diện co giãn theo màn hình, có menu di động, đánh dấu mục đ
 ├── main.js         Điều hướng, bộ lọc, hiệu ứng cuộn và năm hiện tại
 ├── avt.jpg         Ảnh gốc lưu trữ
 ├── avt.webp        Ảnh đại diện trên trang
-├── portfolio.webp  Ảnh minh họa dự án
+├── ai-text-similarity.png  Giao diện đối chiếu văn bản của đồ án
+├── portfolio.webp  Ảnh minh họa portfolio
 ├── favicon.svg     Biểu tượng trang
 └── README.md       Hướng dẫn này
 ```
