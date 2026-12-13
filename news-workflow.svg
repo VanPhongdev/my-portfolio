@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <title>News Website editorial workflow</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#286e55"/>
+    </marker>
+  </defs>
+  <path fill="#edf3ef" d="M0 0h800v500H0z"/>
+  <g font-family="Arial, sans-serif" fill="#202b29">
+    <text x="44" y="64" font-size="21" font-weight="bold" letter-spacing="3" fill="#286e55">NEWS WEBSITE</text>
+    <text x="44" y="129" font-family="Georgia, serif" font-size="52">From draft to publication</text>
+    <path stroke="#aec7bc" stroke-width="2" d="M44 161H756"/>
+    <g fill="none" stroke="#286e55" stroke-width="3" marker-end="url(#arrow)">
+      <path d="M176 270H226"/>
+      <path d="M384 270H434"/>
+      <path d="M590 270H640"/>
+      <path d="M307 309V390Q307 404 293 404H125Q110 404 110 390V317"/>
+    </g>
+    <g text-anchor="middle">
+      <g fill="#fff" stroke="#94b4a6" stroke-width="2">
+        <rect x="44" y="232" width="132" height="76" rx="8"/>
+        <rect x="233" y="232" width="150" height="76" rx="8"/>
+        <rect x="441" y="232" width="148" height="76" rx="8"/>
+      </g>
+      <rect x="647" y="232" width="109" height="76" rx="8" fill="#286e55"/>
+      <g font-size="26" font-weight="bold">
+        <text x="110" y="279">Draft</text>
+        <text x="308" y="279">In review</text>
+        <text x="515" y="279">Approved</text>
+        <text x="701" y="279" fill="#fff">Live</text>
+      </g>
+      <g font-size="23" fill="#395e50">
+        <text x="201" y="211">Submit</text>
+        <text x="612" y="211">Publish</text>
+        <text x="208" y="376">Rejected</text>
+      </g>
+    </g>
+    <text x="343" y="411" font-size="24" fill="#395e50">Author revises and resubmits</text>
+  </g>
+</svg>

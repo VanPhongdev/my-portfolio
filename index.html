@@ -34,7 +34,7 @@
         <!-- HEADER | Thông tin cá nhân và chữ viết tắt cũng có ở Footer. -->
         <header class="site-header">
             <a class="brand" href="#home" aria-label="VP Van Phong. Home">
-                <span class="brand-mark">VP</span>
+                <img src="favicon.svg" width="34" height="34" alt="" />
                 <span>Van Phong<span class="brand-dot">.</span></span>
             </a>
 
@@ -75,8 +75,8 @@
                     </p>
 
                     <p class="hero-description">
-                        I study information technology in Da Nang and enjoy building
-                        web and mobile tools for everyday problems.
+                        I'm an IT student focused on backend development, especially APIs,
+                        databases, and search.
                     </p>
 
                     <div class="hero-actions">
@@ -91,6 +91,12 @@
 
                     <!-- GITHUB | URL hồ sơ cá nhân. Khi đổi email, sửa cả liên kết bên dưới và Contact. -->
                     <div class="social-row">
+                        <!-- CV | Thay GOOGLE_DRIVE_URL bằng link chia sẻ PDF rồi bỏ chú thích quanh thẻ a. -->
+                        <!--
+                        <a class="cv-link" href="GOOGLE_DRIVE_URL" target="_blank" rel="noopener noreferrer">
+                            Download CV <span aria-hidden="true">↓</span>
+                        </a>
+                        -->
                         <a href="https://github.com/VanPhongdev" target="_blank" rel="noreferrer">GitHub ↗</a>
                         <a href="mailto:ngvphongdev@gmail.com">Email ↗</a>
                     </div>
@@ -115,7 +121,7 @@
                 </a>
             </section>
 
-            <!-- ABOUT | Tiểu sử và các số liệu trong about-facts. -->
+            <!-- ABOUT | Giới thiệu và định hướng nghề nghiệp. -->
             <section class="section about-section" id="about">
                 <div class="section-heading">
                     <span class="section-index">01 / ABOUT</span>
@@ -124,36 +130,20 @@
 
                 <div class="about-content">
                     <p class="lead">
-                        I'm <strong>Van Phong</strong>. I like turning an idea into a simple interface
-                        that people can use.
+                        I'm <strong>Van Phong</strong>, an IT student in Da Nang working toward
+                        a career as a backend developer.
                     </p>
 
                     <p>
-                        At university, I’m studying programming, databases, and software development.
-                        In my own projects, I explore how UI design shapes the way people use websites and mobile apps.
+                        I learn best by building things. When I work on a new feature, I like
+                        to trace how data moves through the application, from the first API
+                        request to the database query and back.
                     </p>
 
                     <p>
-                        Beyond writing code, I enjoy exploring new things,
-                        taking part in community activities, and capturing memorable experiences.
+                        My next goal is to work on a team where I can learn from experienced
+                        developers and build reliable services that are easy for others to maintain.
                     </p>
-
-                    <div class="about-facts">
-                        <div>
-                            <strong>01+</strong>
-                            <span>Years learning</span>
-                        </div>
-
-                        <div>
-                            <strong>05+</strong>
-                            <span>Projects explored</span>
-                        </div>
-
-                        <div>
-                            <strong>∞</strong>
-                            <span>Things to learn</span>
-                        </div>
-                    </div>
                 </div>
             </section>
 
@@ -169,14 +159,14 @@
                         <span class="project-type">GRADUATION PROJECT</span>
                         <h3>AI Text Similarity</h3>
                         <p>
-                            How do you spot a borrowed passage when the wording has changed?
-                            I combined TF-IDF keyword matching with multilingual E5 embeddings to
-                            find similar passages in Vietnamese documents. Select a highlighted
-                            sentence to review the likely source alongside it.
+                            How do you find the source of a passage that's been rephrased?
+                            I combined TF-IDF and multilingual E5 embeddings to compare Vietnamese
+                            passages by both wording and meaning. Readers can select a highlighted
+                            sentence to see a possible source beside it.
                         </p>
                         <p>
-                            The system achieved a <strong>90.48% F1 score</strong> for detecting text reuse
-                            on 72 test documents checked against 764 sources.
+                            In a test comparing 72 documents against 764 sources, the system
+                            achieved a <strong>90.48% F1 score</strong> for detecting text reuse.
                         </p>
                         <div class="tag-list">
                             <span>React</span>
@@ -192,20 +182,82 @@
                 </article>
 
                 <article class="project-card">
+                    <img src="tramspace.webp" alt="TramSpace sign-in page with a preview of the social feed"
+                        width="1918" height="1078" loading="lazy" />
+                    <div class="project-info">
+                        <span class="project-type">FULL-STACK PROJECT · IN DEVELOPMENT</span>
+                        <h3>TramSpace</h3>
+                        <p>
+                            I'm building a social network where people can connect with friends,
+                            share photos, and browse recent posts in a shared feed.
+                        </p>
+                        <p>
+                            I built the API with Node.js and Express. It uses Prisma to store posts
+                            and friendships in PostgreSQL, Redis to manage sessions, and Cloudinary
+                            to upload multiple photos in parallel.
+                        </p>
+                        <div class="tag-list">
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>PostgreSQL</span>
+                            <span>Prisma</span>
+                            <span>Redis</span>
+                            <span>React</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="text-link" href="https://github.com/VanPhongdev/tramspace"
+                                aria-label="View source on GitHub for TramSpace"
+                                target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a>
+                            <a class="text-link" href="https://tram-space.vercel.app/"
+                                target="_blank" rel="noopener noreferrer">Open TramSpace <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="news-workflow.svg" alt="Editorial workflow from draft to review, approval and publication, with rejected articles returned to draft"
+                        width="800" height="500" loading="lazy" />
+                    <div class="project-info">
+                        <span class="project-type">BACKEND PROJECT · CONTENT MANAGEMENT</span>
+                        <h3>News Website</h3>
+                        <p>
+                            I built a REST API that gives readers, authors, editors, and admins
+                            different permissions at each stage of publication. Authors submit drafts
+                            for review. If an editor rejects a story, the API returns it to draft
+                            so the author can revise and resubmit it.
+                        </p>
+                        <p>
+                            Once a story is live, authors can request its removal. The API prevents
+                            duplicate pending requests and lets editors or admins approve or reject them.
+                        </p>
+                        <div class="tag-list">
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>MongoDB</span>
+                            <span>JWT</span>
+                            <span>RBAC</span>
+                        </div>
+                        <a class="text-link" href="https://github.com/VanPhongdev/news-website"
+                            aria-label="View source on GitHub for News Website"
+                            target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="project-card">
                     <img src="portfolio.webp" alt="Portfolio homepage with introduction and portrait"
                         width="1200" height="750" loading="lazy" />
                     <div class="project-info">
                         <span class="project-type">PERSONAL PROJECT</span>
                         <h3>Personal portfolio</h3>
                         <p>
-                            I designed this site to put the code behind each project one click away.
-                            You can also filter my timeline to explore what I learned at university
-                            and what I taught myself through personal projects.
+                            I designed this site so you can go from a project summary to its source
+                            code in one click. You can also filter my timeline to see what I studied
+                            at university and what I learned through independent projects.
                         </p>
                         <p>
-                            I built keyboard navigation and reduced motion support into the responsive
-                            layout. Even with JavaScript turned off, every project and timeline entry
-                            stays readable.
+                            The site supports keyboard navigation and respects reduced motion
+                            preferences. Every project and timeline entry is readable even
+                            with JavaScript turned off.
                         </p>
                         <div class="tag-list">
                             <span>HTML</span>
@@ -230,8 +282,8 @@
                     <div class="timeline-filters" hidden role="group" aria-label="Filter timeline">
                         <button class="filter-btn" aria-pressed="true" data-filter="all">All</button>
                         <button class="filter-btn" aria-pressed="false" data-filter="education">Education</button>
-                        <button class="filter-btn" aria-pressed="false" data-filter="experience">Self-study</button>
-                        <button class="filter-btn" aria-pressed="false" data-filter="activity">Activities</button>
+                        <button class="filter-btn" aria-pressed="false" data-filter="self-study">Self-study</button>
+                        <button class="filter-btn" aria-pressed="false" data-filter="graduation">Graduation Project</button>
                     </div>
 
                     <div class="timeline">
@@ -247,40 +299,61 @@
                                 <h3>University of Technology and Education - The University of Danang</h3>
 
                                 <p>
-                                    Student majoring in Information Technology. Focused on building a strong foundation
-                                    in programming, databases, and software development.
+                                    I'm majoring in Information Technology, with coursework in
+                                    programming, databases, and software development.
                                 </p>
                             </div>
                         </article>
 
-                        <article class="timeline-item" data-category="experience">
+                        <article class="timeline-item" data-category="self-study">
                             <span class="timeline-dot"></span>
 
-                            <div class="timeline-date">2025 — NOW</div>
+                            <div class="timeline-date">2025</div>
 
                             <div class="timeline-detail">
-                                <span class="timeline-type">LEARNING</span>
-                                <h3>Self-learning & Building</h3>
+                                <span class="timeline-type">SELF-STUDY</span>
+                                <h3>Turning editorial rules into API logic</h3>
 
                                 <p>
-                                    Proactively learning new technologies, practicing through personal projects,
-                                    and sharing knowledge along the way.
+                                    On News Website, I learned to design an API around the way a newsroom
+                                    works. I used Express and MongoDB to track each story’s status and
+                                    control who could edit it at each stage.
                                 </p>
                             </div>
                         </article>
 
-                        <article class="timeline-item" data-category="activity">
+                        <article class="timeline-item" data-category="self-study">
                             <span class="timeline-dot"></span>
 
-                            <div class="timeline-date">2024 — 2025</div>
+                            <div class="timeline-date">2026 — NOW</div>
 
                             <div class="timeline-detail">
-                                <span class="timeline-type">ACTIVITIES</span>
-                                <h3>Community & University Activities</h3>
+                                <span class="timeline-type">SELF-STUDY</span>
+                                <h3>Managing accounts and sessions</h3>
 
                                 <p>
-                                    Participated in events, activities, and connected with people
-                                    who share similar interests.
+                                    I learned to manage login sessions with Redis in TramSpace.
+                                    I then explored NestJS in MarketHub, where I added email
+                                    verification and made password changes invalidate existing
+                                    refresh tokens.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-item" data-category="graduation">
+                            <span class="timeline-dot"></span>
+
+                            <div class="timeline-date">2026</div>
+
+                            <div class="timeline-detail">
+                                <span class="timeline-type">GRADUATION PROJECT</span>
+                                <h3>AI integration and semantic search</h3>
+
+                                <p>
+                                    While building AI Text Similarity, I learned to integrate an
+                                    multilingual embedding model into a FastAPI service for semantic
+                                    search. Working with labeled examples taught me how to use precision
+                                    and recall to assess false matches and missed cases of text reuse.
                                 </p>
                             </div>
                         </article>
@@ -300,30 +373,30 @@
                     <h2>Things I<br><em>work with.</em></h2>
 
                     <p>
-                        Technologies, tools, and skills I'm currently using or exploring.
+                        These are the languages, databases, and tools I use in my projects
+                        or study in my own time.
                     </p>
                 </div>
 
                 <div class="skills-grid">
-
                     <div class="skill-group">
                         <span class="skill-number">01</span>
-                        <h3>Web development</h3>
+                        <h3>Languages</h3>
                         <div class="skill-pills">
-                            <span>Express.js</span>
-                            <span>NestJS</span>
-                            <span>React</span>
-                            <span>Node.js</span>
+                            <span>Python</span>
+                            <span>TypeScript</span>
+                            <span>JavaScript</span>
                         </div>
                     </div>
 
                     <div class="skill-group">
                         <span class="skill-number">02</span>
-                        <h3>Programming</h3>
+                        <h3>Backend</h3>
                         <div class="skill-pills">
-                            <span>Python</span>
-                            <span>JavaScript</span>
-                            <span>TypeScript</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>NestJS</span>
+                            <span>FastAPI</span>
                         </div>
                     </div>
 
@@ -331,50 +404,35 @@
                         <span class="skill-number">03</span>
                         <h3>Databases</h3>
                         <div class="skill-pills">
+                            <span>PostgreSQL</span>
                             <span>MySQL</span>
                             <span>SQL Server</span>
-                            <span>SQLite</span>
                             <span>MongoDB</span>
+                            <span>SQLite</span>
                         </div>
                     </div>
 
                     <div class="skill-group">
                         <span class="skill-number">04</span>
-                        <h3>Tools</h3>
+                        <h3>Frontend</h3>
                         <div class="skill-pills">
-                            <span>Git & GitHub</span>
-                            <span>VS Code</span>
+                            <span>React</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <span class="skill-number">05</span>
+                        <h3>Tools &amp; DevOps</h3>
+                        <div class="skill-pills">
+                            <span>Git</span>
+                            <span>GitHub</span>
                             <span>Docker</span>
                             <span>Postman</span>
+                            <span>VS Code</span>
                         </div>
                     </div>
-
-                </div>
-            </section>
-
-            <!-- INTERESTS | Cập nhật cả đoạn giới thiệu và danh sách sở thích. -->
-            <section class="section extras-section">
-                <div class="extras-card">
-
-                    <div>
-                        <span class="section-index">05 / BEYOND THE SCREEN</span>
-                        <h2>Life is more than<br><em>just coding.</em></h2>
-                    </div>
-
-                    <div class="extras-copy">
-                        <p>
-                            I also enjoy music, traveling, photography, discovering new coffee shops,
-                            and meeting interesting people.
-                        </p>
-
-                        <div class="interest-list">
-                            <span>✳ Learning</span>
-                            <span>↗ Traveling</span>
-                            <span>◎ Photography</span>
-                            <span>♡ Music</span>
-                        </div>
-                    </div>
-
                 </div>
             </section>
 
@@ -382,13 +440,13 @@
             <section class="contact-section" id="contact">
 
                 <div class="contact-inner">
-                    <span class="section-index">06 / GET IN TOUCH</span>
+                    <span class="section-index">05 / GET IN TOUCH</span>
 
                     <h2>Have something<br>in <em>mind?</em></h2>
 
                     <p>
-                        I'm always open to great conversations, interesting ideas,
-                        and new opportunities to connect.
+                        Have a question about my projects or a backend role in mind?
+                        I'd love to hear from you.
                     </p>
 
                     <address class="contact-links">
@@ -437,7 +495,7 @@
         <!-- FOOTER -->
         <footer class="site-footer">
             <a class="brand" href="#home">
-                <span class="brand-mark">VP</span>
+                <img src="favicon.svg" width="34" height="34" alt="" />
                 <span>Van Phong<span class="brand-dot">.</span></span>
             </a>
 

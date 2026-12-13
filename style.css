@@ -85,16 +85,6 @@ button:focus-visible {
     letter-spacing: -.5px
 }
 
-.brand-mark {
-    width: 34px;
-    height: 34px;
-    display: grid;
-    place-items: center;
-    background: var(--ink);
-    color: white;
-    border-radius: 50%
-}
-
 .brand-dot {
     color: #71b99b
 }
@@ -254,7 +244,8 @@ button:focus-visible {
 
 .social-row {
     display: flex;
-    gap: 22px;
+    flex-wrap: wrap;
+    gap: 0 clamp(12px, 3vw, 22px);
     margin-top: 28px
 }
 
@@ -266,6 +257,12 @@ button:focus-visible {
     display: inline-flex;
     align-items: center;
     min-height: 44px
+}
+
+.social-row .cv-link {
+    gap: 5px;
+    font-weight: 600;
+    color: var(--accent)
 }
 
 .hero-visual {
@@ -340,8 +337,7 @@ button:focus-visible {
 
 .projects-section h2,
 .section-heading h2,
-.section-title-row h2,
-.extras-card h2 {
+.section-title-row h2 {
     font: 500 clamp(42px, 5vw, 64px)/1.02 var(--display);
     letter-spacing: -.055em;
     margin: 27px 0 0
@@ -350,7 +346,6 @@ button:focus-visible {
 .projects-section h2 em,
 .section-heading h2 em,
 .section-title-row h2 em,
-.extras-card h2 em,
 .contact-inner h2 em {
     font-family: var(--serif);
     font-weight: 400;
@@ -379,25 +374,6 @@ button:focus-visible {
     color: var(--accent)
 }
 
-.about-facts {
-    display: flex;
-    gap: 50px;
-    margin-top: 37px;
-    padding-top: 25px;
-    border-top: 1px solid var(--line)
-}
-
-.about-facts div {
-    display: flex;
-    flex-direction: column;
-    gap: 6px
-}
-
-.about-facts strong {
-    font: 600 27px var(--display)
-}
-
-.about-facts span,
 .timeline-date,
 .site-footer > span,
 .back-top {
@@ -463,6 +439,12 @@ button:focus-visible {
 .project-info p {
     color: var(--muted);
     line-height: 1.7
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 22px
 }
 
 .project-info .text-link {
@@ -569,7 +551,7 @@ button:focus-visible {
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     border-top: 1px solid var(--line);
     border-bottom: 1px solid var(--line)
 }
@@ -594,46 +576,6 @@ button:focus-visible {
 
 .skill-pills span {
     background: #fff
-}
-
-.extras-section {
-    border: 0;
-    padding-top: 15px;
-    padding-bottom: 110px
-}
-
-.extras-card {
-    background: #e9eee9;
-    padding: 55px 6%;
-    display: grid;
-    grid-template-columns: 1fr .8fr;
-    gap: 8%;
-    align-items: center
-}
-
-.extras-card h2 {
-    font-size: 48px
-}
-
-.extras-copy p {
-    font-size: 15px;
-    line-height: 1.7;
-    color: var(--muted)
-}
-
-.interest-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 9px;
-    margin-top: 20px
-}
-
-.interest-list span {
-    font-size: 12px;
-    padding: 8px 11px;
-    border: 1px solid #d0d9d2;
-    border-radius: 30px;
-    color: var(--muted)
 }
 
 .contact-section {
@@ -764,12 +706,14 @@ button:focus-visible {
         grid-template-columns: 1fr 1fr;
         gap: 4%
     }
+}
 
+@media (max-width: 1100px) {
     .skills-grid {
         grid-template-columns: 1fr 1fr
     }
 
-    .skill-group:nth-child(2) {
+    .skill-group:nth-child(even) {
         border-right: 0
     }
 
@@ -777,12 +721,12 @@ button:focus-visible {
         border-top: 1px solid var(--line)
     }
 
-    .skill-group:nth-child(3) {
+    .skill-group:nth-child(odd) {
         padding-left: 0
     }
 
-    .extras-card h2 {
-        font-size: 38px
+    .skill-group:last-child {
+        grid-column: 1 / -1
     }
 }
 
@@ -921,11 +865,6 @@ button:focus-visible {
         bottom: 18px
     }
 
-    .about-facts {
-        gap: 16px;
-        justify-content: space-between
-    }
-
     .about-content .lead {
         font-size: 20px
     }
@@ -944,8 +883,7 @@ button:focus-visible {
         margin: 16px 0
     }
 
-    .project-card,
-    .extras-card {
+    .project-card {
         grid-template-columns: 1fr;
         gap: 24px
     }
@@ -954,10 +892,6 @@ button:focus-visible {
         grid-template-columns: 1fr;
         gap: 8px;
         padding-left: 18px
-    }
-
-    .extras-card {
-        padding: 32px 6%
     }
 
     .contact-section {
@@ -1022,7 +956,11 @@ button:focus-visible {
 
     .timeline-filters {
         display: grid;
-        grid-template-columns: 1fr 1fr
+        grid-template-columns: 2fr 3fr
+    }
+
+    .filter-btn {
+        padding-inline: 6px
     }
 }
 
@@ -1106,6 +1044,7 @@ button:active {
     .skill-group:nth-child(2) { animation-delay: 60ms }
     .skill-group:nth-child(3) { animation-delay: 120ms }
     .skill-group:nth-child(4) { animation-delay: 180ms }
+    .skill-group:nth-child(5) { animation-delay: 240ms }
 
     .timeline-item.filtered-in {
         animation: rise .25s var(--ease)
@@ -1132,7 +1071,7 @@ button:active {
 }
 
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-    .button:hover, .project-card:hover img, .contact-links a:hover svg {
+    .cv-link:hover, .button:hover, .project-card:hover img, .contact-links a:hover svg {
         transform: translateY(-2px)
     }
 

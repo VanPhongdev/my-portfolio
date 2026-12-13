@@ -95,7 +95,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 
     const targets = [
         '.about-section', '.projects-section h2', '.project-card', '.journey-section .section-heading',
-        '.timeline-item', '.skills-section .section-title-row', '.skill-group', '.extras-card', '.contact-inner'
+        '.timeline-item', '.skills-section .section-title-row', '.skill-group', '.contact-inner'
     ];
     document.querySelectorAll(targets.join(', ')).forEach(element => observer.observe(element));
 }
