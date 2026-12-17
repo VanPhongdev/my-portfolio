@@ -5,4 +5,4 @@ const [projects, generated] = await Promise.all(['projects', 'generated'].map(as
     const response = await fetch('./data/' + name + '.json');
     return response.json();
 }));
-document.querySelector('#projects-preview').outerHTML = renderCards(projects, generated);
+document.querySelector('#projects-preview').outerHTML = renderCards(projects, generated).html;

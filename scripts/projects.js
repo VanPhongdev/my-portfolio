@@ -1,3 +1,5 @@
+const hasText = value => typeof value === 'string' && value.trim();
+
 export function featuredProjects(projects) {
     const seen = new Set();
     for (const project of projects) {
@@ -6,7 +8,6 @@ export function featuredProjects(projects) {
             throw new Error('Missing, invalid or duplicate repo: ' + repo);
         }
         seen.add(repo.toLowerCase());
-        const hasText = value => typeof value === 'string' && value.trim();
         if (![title, type].every(hasText) || !Array.isArray(description) || !description.length ||
             !description.every(hasText) || (featured !== undefined && typeof featured !== 'boolean') ||
             (technologies && (!Array.isArray(technologies) || !technologies.every(hasText)))) {
@@ -28,10 +29,12 @@ function link(url, label, title) {
 }
 
 export function renderCards(projects, generated) {
-    return featuredProjects(projects).map(project => {
+    const images = [];
+    const html = featuredProjects(projects).map(project => {
         const { repo, title, type, description } = project;
         const data = generated[repo] ?? {};
         const image = data.image ?? project.fallback;
+        if (image) images.push(image.src);
         const technologies = project.technologies ?? data.technologies ?? [];
         const paragraphs = description.map(text =>
             '<p>' + escape(text).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>') + '</p>');
@@ -52,4 +55,5 @@ export function renderCards(projects, generated) {
             </div>
         </article>`;
     }).join('\n');
+    return { html, images };
 }

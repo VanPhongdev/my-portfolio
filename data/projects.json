@@ -8,12 +8,7 @@
       "In a test comparing 72 documents against 764 sources, the system achieved a **90.48% F1 score** for detecting text reuse."
     ],
     "featured": true,
-    "imageAlt": "A highlighted Vietnamese sentence beside its source passage and similarity scores",
-    "fallback": {
-      "src": "ai-text-similarity.png",
-      "width": 1440,
-      "height": 900
-    }
+    "imageAlt": "A highlighted Vietnamese sentence beside its source passage and similarity scores"
   },
   {
     "repo": "moviex",
@@ -25,11 +20,6 @@
     ],
     "featured": true,
     "imageAlt": "MovieX homepage featuring Ga cuối trên mây and the Top 10 trending titles",
-    "fallback": {
-      "src": "moviex.webp",
-      "width": 1600,
-      "height": 960
-    },
     "report": "docs/TEST_REPORT.md"
   },
   {
@@ -41,12 +31,7 @@
       "I built the API with Node.js and Express. It uses Prisma to store posts and friendships in PostgreSQL, Redis to manage sessions, and Cloudinary to upload multiple photos in parallel."
     ],
     "featured": true,
-    "imageAlt": "TramSpace sign-in page with a preview of the social feed",
-    "fallback": {
-      "src": "tramspace.webp",
-      "width": 1918,
-      "height": 1078
-    }
+    "imageAlt": "TramSpace sign-in page with a preview of the social feed"
   },
   {
     "repo": "news-website",

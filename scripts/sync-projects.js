@@ -1,6 +1,5 @@
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync, unlinkSync } from 'node:fs';
-import { posix } from 'node:path';
+import { existsSync, mkdirSync, readFileSync, writeFileSync, unlinkSync } from 'node:fs';
 import { marked } from 'marked';
 import sharp from 'sharp';
 import { featuredProjects } from './projects.js';
@@ -8,7 +7,7 @@ import { featuredProjects } from './projects.js';
 const owner = 'VanPhongdev';
 const cache = 'data/generated.json';
 const images = 'assets/projects';
-const projects = featuredProjects(JSON.parse(readFileSync('data/projects.json', 'utf8')));
+const projects = JSON.parse(readFileSync('data/projects.json', 'utf8'));
 const previous = existsSync(cache) ? JSON.parse(readFileSync(cache, 'utf8')) : {};
 const generated = Object.create(null);
 mkdirSync(images, { recursive: true });
@@ -124,7 +123,7 @@ async function sync(project, old) {
     return data;
 }
 
-for (const project of projects) {
+for (const project of featuredProjects(projects)) {
     const repo = project.repo;
     try {
         generated[repo] = await sync(project, previous[repo]);
@@ -135,10 +134,14 @@ for (const project of projects) {
     }
 }
 
+// Keep the last snapshot while a project is hidden, even if it comes back offline.
+for (const { repo, featured } of projects) {
+    if (featured === false && previous[repo]) generated[repo] = previous[repo];
+}
 writeFileSync(cache, JSON.stringify(generated, null, 2) + '\n');
-for (const file of readdirSync(images)) {
-    const repo = posix.basename(file, '.webp');
-    if (previous[repo]?.image?.src === images + '/' + file && !generated[repo]) {
-        unlinkSync(images + '/' + file);
+for (const [repo, data] of Object.entries(previous)) {
+    const file = images + '/' + repo + '.webp';
+    if (!generated[repo] && /^[\w-][\w.-]*$/.test(repo) && data.image?.src === file && existsSync(file)) {
+        unlinkSync(file);
     }
 }
