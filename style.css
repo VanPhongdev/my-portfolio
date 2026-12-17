@@ -424,6 +424,11 @@ button:focus-visible {
     border-top: 1px solid var(--line)
 }
 
+.project-card .project-info:only-child {
+    grid-column: 1 / -1;
+    max-width: 760px
+}
+
 .project-card img {
     width: 100%;
     height: auto;

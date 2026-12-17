@@ -1,0 +1,13 @@
+{
+  "name": "vanphong-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-projects.js",
+    "build": "node scripts/build.js"
+  },
+  "dependencies": {
+    "marked": "15.0.12",
+    "sharp": "0.34.5"
+  }
+}

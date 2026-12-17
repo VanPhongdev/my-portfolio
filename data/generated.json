@@ -1,0 +1,78 @@
+{
+  "datn-ai-text-similarity": {
+    "source": "https://github.com/VanPhongdev/datn-ai-text-similarity",
+    "demo": null,
+    "report": null,
+    "technologies": [
+      "FastAPI",
+      "PostgreSQL",
+      "Multilingual E5",
+      "React",
+      "Docker Compose",
+      "Python",
+      "TF-IDF"
+    ],
+    "image": {
+      "src": "assets/projects/datn-ai-text-similarity.webp",
+      "width": 1440,
+      "height": 900,
+      "hash": "5a3d613577e9c15fab047d1796015f6fb89e83c65e8e86b465c49aab4c0ef4be"
+    }
+  },
+  "moviex": {
+    "source": "https://github.com/VanPhongdev/moviex",
+    "demo": null,
+    "report": "https://github.com/VanPhongdev/moviex/blob/main/docs/TEST_REPORT.md",
+    "technologies": [
+      "NestJS",
+      "TypeScript",
+      "MySQL",
+      "Prisma",
+      "FFmpeg",
+      "React",
+      "HLS"
+    ],
+    "image": {
+      "src": "assets/projects/moviex.webp",
+      "width": 1600,
+      "height": 960,
+      "hash": "42e1b8e572758c7c344534363fb3e7f0807ad6608afbfa1816fd8ee6d9ed34f2"
+    }
+  },
+  "tramspace": {
+    "source": "https://github.com/VanPhongdev/tramspace",
+    "demo": "https://tram-space.vercel.app/",
+    "report": null,
+    "technologies": [
+      "Node.js",
+      "Express.js",
+      "JavaScript",
+      "PostgreSQL",
+      "Prisma",
+      "Redis",
+      "JWT",
+      "React"
+    ],
+    "image": {
+      "src": "assets/projects/tramspace.webp",
+      "width": 1600,
+      "height": 899,
+      "hash": "65c06d218034f59f246ac206def2ea74a9353293e5f346527d646bd508284d48"
+    }
+  },
+  "news-website": {
+    "source": "https://github.com/VanPhongdev/news-website",
+    "demo": null,
+    "report": null,
+    "technologies": [
+      "Node.js",
+      "Express.js",
+      "JavaScript",
+      "MongoDB",
+      "JWT",
+      "RBAC",
+      "React"
+    ],
+    "image": null
+  }
+}

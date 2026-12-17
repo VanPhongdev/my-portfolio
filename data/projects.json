@@ -1,0 +1,67 @@
+[
+  {
+    "repo": "datn-ai-text-similarity",
+    "title": "AI Text Similarity",
+    "type": "GRADUATION PROJECT",
+    "description": [
+      "How do you find the source of a passage that's been rephrased? I combined TF-IDF and multilingual E5 embeddings to compare Vietnamese passages by both wording and meaning. Readers can select a highlighted sentence to see a possible source beside it.",
+      "In a test comparing 72 documents against 764 sources, the system achieved a **90.48% F1 score** for detecting text reuse."
+    ],
+    "featured": true,
+    "imageAlt": "A highlighted Vietnamese sentence beside its source passage and similarity scores",
+    "fallback": {
+      "src": "ai-text-similarity.png",
+      "width": 1440,
+      "height": 900
+    }
+  },
+  {
+    "repo": "moviex",
+    "title": "MovieX",
+    "type": "FULL-STACK PROJECT · VIDEO STREAMING",
+    "description": [
+      "I built MovieX so viewers can start an episode on one device and finish it on another. During playback, the player saves progress every 15 seconds to the viewer's account, separately for each episode.",
+      "A background worker uses FFmpeg to prepare MP4 files and HLS streams at multiple resolutions. I built the NestJS API to check viewing permissions before issuing a short-lived playback ticket."
+    ],
+    "featured": true,
+    "imageAlt": "MovieX homepage featuring Ga cuối trên mây and the Top 10 trending titles",
+    "fallback": {
+      "src": "moviex.webp",
+      "width": 1600,
+      "height": 960
+    },
+    "report": "docs/TEST_REPORT.md"
+  },
+  {
+    "repo": "tramspace",
+    "title": "TramSpace",
+    "type": "FULL-STACK PROJECT · IN DEVELOPMENT",
+    "description": [
+      "I'm building a social network where people can connect with friends, share photos, and browse recent posts in a shared feed.",
+      "I built the API with Node.js and Express. It uses Prisma to store posts and friendships in PostgreSQL, Redis to manage sessions, and Cloudinary to upload multiple photos in parallel."
+    ],
+    "featured": true,
+    "imageAlt": "TramSpace sign-in page with a preview of the social feed",
+    "fallback": {
+      "src": "tramspace.webp",
+      "width": 1918,
+      "height": 1078
+    }
+  },
+  {
+    "repo": "news-website",
+    "title": "News Website",
+    "type": "BACKEND PROJECT · CONTENT MANAGEMENT",
+    "description": [
+      "I built a REST API that gives readers, authors, editors, and admins different permissions at each stage of publication. Authors submit drafts for review. If an editor rejects a story, the API returns it to draft so the author can revise and resubmit it.",
+      "Once a story is live, authors can request its removal. The API prevents duplicate pending requests and lets editors or admins approve or reject them."
+    ],
+    "featured": true,
+    "imageAlt": "Editorial workflow from draft to review, approval and publication, with rejected articles returned to draft",
+    "fallback": {
+      "src": "news-workflow.svg",
+      "width": 800,
+      "height": 500
+    }
+  }
+]
