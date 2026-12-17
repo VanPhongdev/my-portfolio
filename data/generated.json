@@ -1,6 +1,6 @@
 {
-  "datn-ai-text-similarity": {
-    "source": "https://github.com/VanPhongdev/datn-ai-text-similarity",
+  "ai-text-similarity": {
+    "source": "https://github.com/VanPhongdev/ai-text-similarity",
     "demo": null,
     "report": null,
     "technologies": [
@@ -13,7 +13,7 @@
       "TF-IDF"
     ],
     "image": {
-      "src": "assets/projects/datn-ai-text-similarity.webp",
+      "src": "assets/projects/ai-text-similarity.webp",
       "width": 1440,
       "height": 900,
       "hash": "5a3d613577e9c15fab047d1796015f6fb89e83c65e8e86b465c49aab4c0ef4be"
