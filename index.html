@@ -6,14 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- SEO | Khi đổi thông tin cá nhân, sửa cả description và title. -->
     <meta name="description"
-        content="Nguyen Van Phong, a software developer and IT student in Da Nang, Viet Nam. Explore my projects, education, and development toolkit." />
+        content="Nguyen Van Phong builds applications with a focus on backend services, APIs, and data. Explore projects in semantic search, video streaming, and more." />
     <meta name="theme-color" content="#f7f8fa" />
 
     <!-- OPEN GRAPH | Tiêu đề và mô tả khi chia sẻ trang. -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Nguyen Van Phong — Software Developer" />
     <meta property="og:description"
-        content="Nguyen Van Phong, a software developer and IT student in Da Nang, Viet Nam. Explore my projects, education, and development toolkit." />
+        content="Nguyen Van Phong builds applications with a focus on backend services, APIs, and data. Explore projects in semantic search, video streaming, and more." />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 
     <title>Nguyen Van Phong — Software Developer</title>
@@ -78,8 +78,8 @@
                     </p>
 
                     <p class="hero-description">
-                        I'm an IT student focused on backend development, especially APIs,
-                        databases, and search.
+                        I build applications with a focus on backend services, from APIs
+                        that power search to background workers that process video.
                     </p>
 
                     <div class="hero-actions">
@@ -134,19 +134,19 @@
 
                 <div class="about-content">
                     <p class="lead">
-                        I'm <strong>Van Phong</strong>, an IT student in Da Nang working toward
-                        a career as a backend developer.
+                        I'm <strong>Van Phong</strong>, a software developer based in Da Nang, Vietnam.
+                        I enjoy figuring out how applications work behind the scenes.
                     </p>
 
                     <p>
-                        I learn best by building things. When I work on a new feature, I like
-                        to trace how data moves through the application, from the first API
-                        request to the database query and back.
+                        When I design an API, I like to start with a question. What happens if
+                        someone taps the same button twice? Thinking through cases like this
+                        helps me decide how to handle retries and keep data consistent.
                     </p>
 
                     <p>
-                        My next goal is to work on a team where I can learn from experienced
-                        developers and build reliable services that are easy for others to maintain.
+                        I want to grow as a backend developer on a team where I can learn
+                        from code reviews and help build services that are easy to maintain.
                     </p>
                 </div>
             </section>
@@ -183,6 +183,41 @@
                         <a class="text-link" href="https://github.com/VanPhongdev/datn-ai-text-similarity"
                             aria-label="View source on GitHub for AI Text Similarity" target="_blank"
                             rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="moviex.webp" alt="MovieX video streaming platform"
+                        width="1672" height="941" loading="lazy" />
+                    <div class="project-info">
+                        <span class="project-type">FULL-STACK PROJECT · VIDEO STREAMING</span>
+                        <h3>MovieX</h3>
+                        <p>
+                            I built a streaming platform where viewers can pick up an episode
+                            where they left off. Administrators can upload a movie and keep
+                            editing its details while the video is being processed.
+                        </p>
+                        <p>
+                            I moved video conversion out of the upload request. A background
+                            worker uses FFmpeg to turn MP4 files into HLS streams and records
+                            each job's progress in MySQL.
+                        </p>
+                        <div class="tag-list">
+                            <span>NestJS</span>
+                            <span>TypeScript</span>
+                            <span>Prisma</span>
+                            <span>MySQL</span>
+                            <span>FFmpeg</span>
+                            <span>HLS</span>
+                            <span>React</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="text-link" href="https://github.com/VanPhongdev/moviex"
+                                aria-label="View source on GitHub for MovieX" target="_blank"
+                                rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a>
+                            <a class="text-link" href="https://github.com/VanPhongdev/moviex/blob/main/docs/TEST_REPORT.md"
+                                target="_blank" rel="noopener noreferrer">View test report <span aria-hidden="true">↗</span></a>
+                        </div>
                     </div>
                 </article>
 
@@ -246,33 +281,6 @@
                         <a class="text-link" href="https://github.com/VanPhongdev/news-website"
                             aria-label="View source on GitHub for News Website" target="_blank"
                             rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <img src="portfolio.webp" alt="Portfolio homepage with introduction and portrait" width="1200"
-                        height="750" loading="lazy" />
-                    <div class="project-info">
-                        <span class="project-type">PERSONAL PROJECT</span>
-                        <h3>Personal portfolio</h3>
-                        <p>
-                            I designed this site so you can go from a project summary to its source
-                            code in one click. You can also filter my timeline to see what I studied
-                            at university and what I learned through independent projects.
-                        </p>
-                        <p>
-                            The site supports keyboard navigation and respects reduced motion
-                            preferences. Every project and timeline entry is readable even
-                            with JavaScript turned off.
-                        </p>
-                        <div class="tag-list">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                        <a class="text-link" href="https://github.com/VanPhongdev/my-portfolio"
-                            aria-label="View source on GitHub for Personal portfolio" target="_blank"
-                            rel="noreferrer">View source on GitHub <span aria-hidden="true">↗</span></a>
                     </div>
                 </article>
             </section>
@@ -357,10 +365,28 @@
                                 <h3>AI integration and semantic search</h3>
 
                                 <p>
-                                    While building AI Text Similarity, I learned to integrate an
+                                    While building AI Text Similarity, I learned to integrate a
                                     multilingual embedding model into a FastAPI service for semantic
                                     search. Working with labeled examples taught me how to use precision
                                     and recall to assess false matches and missed cases of text reuse.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-item" data-category="self-study">
+                            <span class="timeline-dot"></span>
+
+                            <div class="timeline-date">2026</div>
+
+                            <div class="timeline-detail">
+                                <span class="timeline-type">SELF-STUDY</span>
+                                <h3>Background processing and video streaming</h3>
+
+                                <p>
+                                    What happens if a worker stops halfway through a video conversion?
+                                    Building MovieX taught me to use database transactions so only one
+                                    worker can claim a job at a time. I also added a retry limit so
+                                    interrupted jobs can run again without getting stuck in a loop.
                                 </p>
                             </div>
                         </article>
@@ -404,18 +430,24 @@
                             <span>Express.js</span>
                             <span>NestJS</span>
                             <span>FastAPI</span>
+                            <span>RESTful APIs</span>
+                            <span>Socket.IO</span>
+                            <span>JWT</span>
+                            <span>RBAC</span>
                         </div>
                     </div>
 
                     <div class="skill-group">
                         <span class="skill-number">03</span>
-                        <h3>Databases</h3>
+                        <h3>Databases &amp; ORM</h3>
                         <div class="skill-pills">
                             <span>PostgreSQL</span>
                             <span>MySQL</span>
                             <span>SQL Server</span>
                             <span>MongoDB</span>
                             <span>SQLite</span>
+                            <span>Redis</span>
+                            <span>Prisma ORM</span>
                         </div>
                     </div>
 
@@ -436,6 +468,7 @@
                             <span>Git</span>
                             <span>GitHub</span>
                             <span>Docker</span>
+                            <span>FFmpeg</span>
                             <span>Postman</span>
                             <span>VS Code</span>
                         </div>
@@ -478,15 +511,6 @@
                                     <path d="M14 22v-9h3l.5-4H14V7q0-2 2-2h2V2h-3q-5 0-5 5v2H7v4h3v9Z" />
                                 </svg>
                                 Facebook
-                            </a>
-                            <!-- TODO: Thay URL mẫu bằng đường dẫn LinkedIn cá nhân chính thức -->
-                            <a href="https://www.linkedin.com/in/your-profile/" target="_blank"
-                                rel="noopener noreferrer">
-                                <svg aria-hidden="true" viewBox="0 0 24 24">
-                                    <rect x="2" y="2" width="20" height="20" rx="3" />
-                                    <path d="M7 10v7m4 0v-7m0 3a3 3 0 0 1 6 0v4M7 7h.01" />
-                                </svg>
-                                LinkedIn
                             </a>
                         </div>
                     </address>
