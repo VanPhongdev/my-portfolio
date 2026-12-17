@@ -17,7 +17,7 @@ Giao diện co giãn theo màn hình, có menu di động, đánh dấu mục đ
 ├── avt.jpg                     Ảnh gốc lưu trữ
 ├── avt.webp                    Ảnh đại diện trên trang
 ├── ai-text-similarity.png      Giao diện đối chiếu văn bản của đồ án
-├── moviex.webp                 Banner MovieX
+├── moviex.webp                 Giao diện trang chủ MovieX
 ├── tramspace.webp              Giao diện đăng nhập TramSpace
 ├── news-workflow.svg           Sơ đồ quy trình duyệt bài của News Website
 ├── portfolio.webp              Ảnh portfolio cũ, hiện không hiển thị

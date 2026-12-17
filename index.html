@@ -187,20 +187,20 @@
                 </article>
 
                 <article class="project-card">
-                    <img src="moviex.webp" alt="MovieX video streaming platform"
-                        width="1672" height="941" loading="lazy" />
+                    <img src="moviex.webp" alt="MovieX homepage featuring Ga cuối trên mây and the Top 10 trending titles"
+                        width="1600" height="960" loading="lazy" />
                     <div class="project-info">
                         <span class="project-type">FULL-STACK PROJECT · VIDEO STREAMING</span>
                         <h3>MovieX</h3>
                         <p>
-                            I built a streaming platform where viewers can pick up an episode
-                            where they left off. Administrators can upload a movie and keep
-                            editing its details while the video is being processed.
+                            I built MovieX so viewers can start an episode on one device and
+                            finish it on another. During playback, the player saves progress
+                            every 15 seconds to the viewer's account, separately for each episode.
                         </p>
                         <p>
-                            I moved video conversion out of the upload request. A background
-                            worker uses FFmpeg to turn MP4 files into HLS streams and records
-                            each job's progress in MySQL.
+                            A background worker uses FFmpeg to prepare MP4 files and HLS streams
+                            at multiple resolutions. I built the NestJS API to check viewing
+                            permissions before issuing a short-lived playback ticket.
                         </p>
                         <div class="tag-list">
                             <span>NestJS</span>
