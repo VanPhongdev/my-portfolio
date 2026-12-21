@@ -27,11 +27,11 @@
     "title": "TramSpace",
     "type": "FULL-STACK PROJECT · IN DEVELOPMENT",
     "description": [
-      "I'm building a social network where people can connect with friends, share photos, and browse recent posts in a shared feed.",
-      "I built the API with Node.js and Express. It uses Prisma to store posts and friendships in PostgreSQL, Redis to manage sessions, and Cloudinary to upload multiple photos in parallel."
+      "TramSpace is a social network for connecting with friends and sharing photos and videos. I added passwordless sign-up with Google and six-digit email verification for addresses that need an extra check.",
+      "The Express API checks viewing permissions before granting access to restricted media stored in Cloudinary. I also built a migration script that backs up existing media and can resume safely if interrupted."
     ],
     "featured": true,
-    "imageAlt": "TramSpace sign-in page with a preview of the social feed"
+    "imageAlt": "TramSpace sign-in page"
   },
   {
     "repo": "news-website",
