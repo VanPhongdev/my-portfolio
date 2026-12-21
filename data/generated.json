@@ -41,23 +41,23 @@
   },
   "tramspace": {
     "source": "https://github.com/VanPhongdev/tramspace",
-    "demo": "https://tram-space.vercel.app/",
+    "demo": null,
     "report": null,
     "technologies": [
       "Node.js",
       "Express.js",
-      "JavaScript",
       "PostgreSQL",
-      "Prisma",
       "Redis",
-      "JWT",
-      "React"
+      "React",
+      "Docker Compose",
+      "JavaScript",
+      "Prisma"
     ],
     "image": {
       "src": "assets/projects/tramspace.webp",
-      "width": 1600,
-      "height": 899,
-      "hash": "65c06d218034f59f246ac206def2ea74a9353293e5f346527d646bd508284d48"
+      "width": 1440,
+      "height": 900,
+      "hash": "a78584e1ce73fa2af6aab96eee8bb135cda08569780214b53ae4c6ebdd2a9970"
     }
   },
   "news-website": {
