@@ -22,7 +22,7 @@
   "moviex": {
     "source": "https://github.com/VanPhongdev/moviex",
     "demo": null,
-    "report": "https://github.com/VanPhongdev/moviex/blob/main/docs/TEST_REPORT.md",
+    "report": null,
     "technologies": [
       "NestJS",
       "TypeScript",
