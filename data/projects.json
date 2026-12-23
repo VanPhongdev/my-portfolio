@@ -15,12 +15,12 @@
     "title": "MovieX",
     "type": "FULL-STACK PROJECT · VIDEO STREAMING",
     "description": [
-      "I built MovieX so viewers can start an episode on one device and finish it on another. During playback, the player saves progress every 15 seconds to the viewer's account, separately for each episode.",
-      "A background worker uses FFmpeg to prepare MP4 files and HLS streams at multiple resolutions. I built the NestJS API to check viewing permissions before issuing a short-lived playback ticket."
+      "MovieX is a video streaming app with a local demo catalog of open films that guests can watch without an account. Signed-in viewers can save films and resume an episode on another device using progress stored in MySQL.",
+      "I built a NestJS API that checks viewing permissions before issuing short-lived playback tickets. An FFmpeg worker transcodes uploads into MP4 and multi-resolution HLS streams in the background, while admins manage the catalog, schedule homepage banners, and moderate comments."
     ],
     "featured": true,
-    "imageAlt": "MovieX homepage featuring Ga cuối trên mây and the Top 10 trending titles",
-    "report": "docs/TEST_REPORT.md"
+    "imageAlt": "MovieX homepage featuring Big Buck Bunny and a shelf of trending demo films",
+    "imageCredits": "https://github.com/VanPhongdev/moviex/blob/main/docs/OPEN_FILMS.md"
   },
   {
     "repo": "tramspace",

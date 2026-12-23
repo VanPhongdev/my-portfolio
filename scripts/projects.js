@@ -51,6 +51,7 @@ export function renderCards(projects, generated) {
                     ${link(source, 'View source on GitHub', title)}
                     ${link(data.demo, 'Live demo', title)}
                     ${project.report ? link(data.report, 'View test report', title) : ''}
+                    ${image ? link(project.imageCredits, 'Image credits', title) : ''}
                 </div>
             </div>
         </article>`;
